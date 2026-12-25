@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Event name</title>
+  <link rel="icon" type="image/png" href="../../../images/favicon.png" />
+  <link rel="stylesheet" type="text/css" href="../../../css/fonts.css" />
+  <link rel="stylesheet" type="text/css" href="../../../css/colours.css" />
+  <link rel="stylesheet" type="text/css" href="../../../css/style.css" />
+  <link rel="stylesheet" type="text/css" href="../../../css/pages.css" />
+  <link rel="stylesheet" type="text/css" href="../../../css/project.css" />
+  <link rel="stylesheet" type="text/css" href="../../../css/loader.css" />
+  <script src="../../../js/hour.js"></script>
+  <script src="../../../js/loader.js"></script>
+</head>
+<body class="sub">
+<div class="loader" role="status">
+  <div class="loader-clock"></div>
+  <p>LOADING</p>
+</div>
+<main class="wrap">
+  <header class="top">
+    <h1 data-preview="title">Event name</h1>
+    <a class="back" href="../../../projects.xhtml">All projects</a>
+  </header>
+    <nav class="tabs" aria-label="Project pages">
+      <a href="../../template.xhtml">Overview</a>
+      <a href="../map.xhtml">Map</a>
+      <a href="../wiki.xhtml" class="is-active" aria-current="page">Wiki</a>
+      <a href="../lore.xhtml">Lore library</a>
+    </nav>
+    <article class="wiki">
+      <aside class="infobox">
+        <!-- Delete the figure if there is no picture -->
+        <figure class="comic" tabindex="0"><img data-preview="photo" src="../../../images/photo5.svg" alt="Describe this picture" /></figure>
+        <dl>
+          <dt>Kind</dt><dd data-preview="kind">History</dd>
+          <dt>Also known as</dt><dd>Add a name</dd>
+          <dt>First appears</dt><dd>Add where</dd>
+        </dl>
+      </aside>
+
+      <p class="lead" data-preview="summary">One line about what happened.</p>
+
+      <!-- The contents list is built from your h2 headings -->
+      <nav class="contents" aria-label="Contents"><strong>Contents</strong><ol></ol></nav>
+
+      <h2>Overview</h2>
+      <p>Write the main description here. Link to other pages with an a tag.</p>
+      <h2>History</h2>
+      <p>What happened, in order.</p>
+      <h2>Connections</h2>
+      <ul><li>A related person, place or part</li><li>Another one</li></ul>
+      <h2>Notes</h2>
+      <p>Open questions and ideas.</p>
+    </article>
+</main>
+<script src="../../../js/wiki.js"></script>
+<script src="../../../js/previews.js"></script>
+</body>
+</html>

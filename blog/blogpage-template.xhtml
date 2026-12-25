@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Post title</title>
+  <link rel="icon" type="image/png" href="../images/favicon.png" />
+  <link rel="stylesheet" type="text/css" href="../css/fonts.css" />
+  <link rel="stylesheet" type="text/css" href="../css/colours.css" />
+  <link rel="stylesheet" type="text/css" href="../css/pages.css" />
+  <link rel="stylesheet" type="text/css" href="../css/blog.css" />
+  <link rel="stylesheet" type="text/css" href="../css/loader.css" />
+  <script src="../js/hour.js"></script>
+  <script src="../js/loader.js"></script>
+</head>
+<body class="blog">
+<div class="loader" role="status">
+  <div class="loader-clock"></div>
+  <p>LOADING</p>
+</div>
+  <div class="toolbar">
+    <a href="../blog.xhtml">All posts</a>
+    <button id="mode" type="button"><span class="to-dark">Dark mode</span><span class="to-light">Light mode</span></button>
+    <label>Background
+      <select id="background">
+        <option value="hour">Hour colour</option><option value="plain">Plain</option><option value="cream">Cream</option><option value="mint">Mint</option><option value="sky">Sky</option><option value="rose">Rose</option>
+      </select>
+    </label>
+    <label>Font
+      <select id="font">
+        <option value="serif">Book</option><option value="sans">Clean</option><option value="easy">Wide</option><option value="mono">Typewriter</option><option value="theme">Site style</option>
+      </select>
+    </label>
+    <button id="smaller" type="button" aria-label="Smaller text">A&#8722;</button>
+    <button id="bigger" type="button" aria-label="Bigger text">A+</button>
+  </div>
+  <article class="article">
+    <p class="date" data-preview="date">Day Month Year</p>
+    <h1 data-preview="title">Post title</h1>
+    <p class="summary" data-preview="summary">One sentence that says what the post is about.</p>
+
+    <!-- The first picture in the post becomes its cover. Delete this line for the placeholder. -->
+    <figure class="comic" tabindex="0"><img data-preview="photo" src="../images/photo1.svg" alt="Describe this picture" /></figure>
+
+    <p>Start writing here. Wrap every paragraph in p tags.</p>
+
+    <h2>A section heading</h2>
+    <p>Another paragraph, with a <a href="../index.xhtml">link</a>.</p>
+
+    <blockquote><p>A quotation or a line you want to stand out.</p></blockquote>
+  </article>
+<script src="../js/blog.js"></script>
+<script src="../js/previews.js"></script>
+</body>
+</html>

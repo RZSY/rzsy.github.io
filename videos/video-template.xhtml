@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Video page</title>
+  <link rel="icon" type="image/png" href="../images/favicon.png" />
+  <link rel="stylesheet" type="text/css" href="../css/fonts.css" />
+  <link rel="stylesheet" type="text/css" href="../css/colours.css" />
+  <link rel="stylesheet" type="text/css" href="../css/style.css" />
+  <link rel="stylesheet" type="text/css" href="../css/pages.css" />
+  <link rel="stylesheet" type="text/css" href="../css/player.css" />
+  <link rel="stylesheet" type="text/css" href="../css/loader.css" />
+  <script src="../js/hour.js"></script>
+  <script src="../js/loader.js"></script>
+</head>
+<body class="sub">
+<div class="loader" role="status">
+  <div class="loader-clock"></div>
+  <p>LOADING</p>
+</div>
+<main class="wrap">
+  <header class="top">
+    <h1>Video title</h1>
+    <a class="back" href="../index.xhtml">Back to menu</a>
+  </header>
+    <p class="lead">A short line about these videos.</p>
+    <!-- VIDEO PLAYER. Each <li> is one video. Nothing else needs editing. -->
+    <div class="player" data-player="yes" tabindex="0">
+      <div class="marquee"><span class="badge">NOW PLAYING</span> <strong data-now="yes"></strong></div>
+      <div class="screen">
+        <button class="big-play" type="button" data-action="play">PLAY</button>
+      </div>
+      <div class="bar" hidden="hidden">
+        <input class="seek" type="range" min="0" max="1000" value="0" aria-label="Position in video" />
+        <button class="main" type="button" data-action="play"><span class="if-paused">Play</span><span class="if-playing">Pause</span></button>
+        <button type="button" data-action="stop">Stop</button>
+        <span class="clock"><span data-time="now">0:00</span> / <span data-time="all">0:00</span></span>
+        <button type="button" data-action="mute"><span class="if-sound">Mute</span><span class="if-muted">Unmute</span></button>
+        <input class="volume" type="range" min="0" max="1" step="0.05" value="1" aria-label="Volume" />
+        <label>Speed <select class="speed"><option value="0.75">0.75x</option><option value="1" selected="selected">1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option><option value="2">2x</option></select></label>
+        <button type="button" data-action="full">Full screen</button>
+      </div>
+      <p class="player-error" hidden="hidden">This video could not be played. Check the file name (capital letters count) and that it is an H.264 .mp4.</p>
+      <ol class="playlist">
+        <li><a href="clip1.mp4" data-poster="../images/photo2.svg">First clip</a></li>
+        <li><a href="clip2.mp4" data-poster="../images/photo5.svg">Second clip</a></li>
+      </ol>
+    </div>
+</main>
+<script src="../js/player.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Midnight Menu</title>
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="stylesheet" type="text/css" href="css/fonts.css" />
+  <link rel="stylesheet" type="text/css" href="css/colours.css" />
+  <link rel="stylesheet" type="text/css" href="css/style.css" />
+  <link rel="stylesheet" type="text/css" href="css/pages.css" />
+  <link rel="stylesheet" type="text/css" href="css/loader.css" />
+  <script src="js/loader.js"></script>
+</head>
+<body>
+<div class="loader" role="status">
+  <div class="loader-clock"></div>
+  <p>LOADING</p>
+</div>
+<main>
+  <svg xmlns="http://www.w3.org/2000/svg" class="scene" viewBox="0 0 1280 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g class="rings"><circle cx="1010" cy="330" r="150" /><circle cx="1010" cy="330" r="230" /><circle cx="1010" cy="330" r="330" /><circle cx="1010" cy="330" r="450" /></g>
+    <circle class="orb" cx="1010" cy="330" r="110" />
+    <path class="hill" d="M0 700L1280 480v420H0z" />
+    <path class="wave" d="M0 800L1280 620v100L0 900z" />
+    <g class="hands"><line id="hour-hand" x1="1010" y1="330" x2="1010" y2="270" stroke-width="10" /><line id="minute-hand" x1="1010" y1="330" x2="1010" y2="240" stroke-width="6" /></g>
+  </svg>
+
+  <div class="content">
+    <header>
+      <h1>"Most of the time, tired describes me well." REEZ (2026)</h1>
+      <div class="when"><span id="weekday"></span> <span id="date"></span> &#183; <span id="time"></span> &#183; <span id="period"></span></div>
+    </header>
+
+    <!-- WHAT'S UP: fills itself from the first post listed in blog.xhtml -->
+    <aside class="whatsup">
+      <h2>What's Going On?</h2>
+      <a class="latest" href="blog.xhtml" data-from-page="yes" data-latest="yes">
+        <span class="comic"><img data-slot="cover" src="images/placeholder.svg" alt="" /></span>
+        <span class="latest-text">
+          <span class="latest-date" data-slot="date"></span>
+          <strong data-slot="title">Read the blog</strong>
+          <span data-slot="summary"></span>
+        </span>
+      </a>
+    </aside>
+
+    <!-- MENU: href = the page each link opens -->
+    <nav aria-label="Menu">
+      <ul class="menu">
+        <li><a href="about.xhtml" aria-describedby="card-about" class="is-active">ABOUT ME</a></li>
+        <li><a href="opinions.xhtml" aria-describedby="card-opinions">OPINIONS</a></li>
+        <li><a href="projects.xhtml" aria-describedby="card-projects">PROJECTS</a></li>
+        <li><a href="blog.xhtml" aria-describedby="card-blog">BLOG</a></li>
+        <li><a href="gallery.xhtml" aria-describedby="card-gallery">GALLERY</a></li>
+      </ul>
+    </nav>
+
+    <!-- CARDS: each id matches a link's aria-describedby -->
+    <div class="cards">
+      <section id="card-about" class="card is-active">
+        <h2>About Me</h2>
+        <p>Get to know the creature behind this ugly thing.</p>
+      </section>
+      <section id="card-opinions" class="card">
+        <h2>Opinions</h2>
+        <p>Some thoughts and one-off stuff I don't feel like expanding but like to keep around.</p>
+      </section>
+      <section id="card-projects" class="card">
+        <h2>Projects</h2>
+        <p>Just a few things I'm working on.</p>
+      </section>
+      <section id="card-blog" class="card">
+        <h2>Blog</h2>
+        <p>Here, spy on me here. Damn stalker</p>
+      </section>
+      <section id="card-gallery" class="card">
+        <h2>Gallery</h2>
+        <p>Some photography, nothing award worthy.</p>
+      </section>
+    </div>
+  </div>
+
+  <div class="dial">
+    <label for="hour">Hour</label>
+    <input id="hour" type="range" min="0" max="23" step="1" />
+    <output id="shown"></output>
+    <button id="live" type="button" hidden="hidden">Back to now</button>
+  </div>
+
+  <!-- Words the clock picks from. Hidden on the page; edit the text, keep the order. -->
+  <ul id="weekday-names" hidden="hidden"><li>SUN</li><li>MON</li><li>TUE</li><li>WED</li><li>THU</li><li>FRI</li><li>SAT</li></ul>
+  <ul id="period-names" hidden="hidden">
+    <li>MIDNIGHT</li> <!-- 00:00 -->
+    <li>SMALL HOURS</li> <!-- 01:00 -->
+    <li>SMALL HOURS</li> <!-- 02:00 -->
+    <li>DEEP NIGHT</li> <!-- 03:00 -->
+    <li>BEFORE DAWN</li> <!-- 04:00 -->
+    <li>FIRST LIGHT</li> <!-- 05:00 -->
+    <li>SUNRISE</li> <!-- 06:00 -->
+    <li>EARLY MORNING</li> <!-- 07:00 -->
+    <li>MORNING</li> <!-- 08:00 -->
+    <li>MORNING</li> <!-- 09:00 -->
+    <li>LATE MORNING</li> <!-- 10:00 -->
+    <li>LATE MORNING</li> <!-- 11:00 -->
+    <li>NOON</li> <!-- 12:00 -->
+    <li>AFTERNOON</li> <!-- 13:00 -->
+    <li>AFTERNOON</li> <!-- 14:00 -->
+    <li>LATE AFTERNOON</li> <!-- 15:00 -->
+    <li>GOLDEN HOUR</li> <!-- 16:00 -->
+    <li>SUNSET</li> <!-- 17:00 -->
+    <li>DUSK</li> <!-- 18:00 -->
+    <li>EVENING</li> <!-- 19:00 -->
+    <li>EVENING</li> <!-- 20:00 -->
+    <li>NIGHT</li> <!-- 21:00 -->
+    <li>NIGHT</li> <!-- 22:00 -->
+    <li>LATE NIGHT</li> <!-- 23:00 -->
+  </ul>
+</main>
+<script src="js/script.js"></script>
+<script src="js/previews.js"></script>
+</body>
+</html>

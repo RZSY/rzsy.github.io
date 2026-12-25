@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found</title>
+  <link rel="icon" type="image/png" href="images/favicon.png" id="icon">
+  <style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#1c1140;color:#fff;font:italic 900 24px "Arial Narrow",sans-serif}h1{font-size:96px;margin:0;text-shadow:8px 6px 0 #e0245e}a{color:#8fe3ff}</style>
+</head>
+<body>
+  <h1>404</h1>
+  <p>That page is not here.</p>
+  <p><a id="home" href="/">Back to the menu</a></p>
+  <script>
+    // Project sites live at name.github.io/repository-name/
+    if (location.hostname.endsWith(".github.io")) {
+      var first = location.pathname.split("/")[1];
+      var folders = ["blog", "gallery", "opinions", "projects", "videos", "images", "css", "js"];
+      if (first && first.indexOf(".") === -1 && folders.indexOf(first) === -1) {
+        document.getElementById("home").href = "/" + first + "/";
+        document.getElementById("icon").href = "/" + first + "/images/favicon.png";
+      }
+    }
+  </script>
+</body>
+</html>

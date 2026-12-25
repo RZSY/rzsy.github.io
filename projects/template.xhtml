@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project name</title>
+  <link rel="icon" type="image/png" href="../images/favicon.png" />
+  <link rel="stylesheet" type="text/css" href="../css/fonts.css" />
+  <link rel="stylesheet" type="text/css" href="../css/colours.css" />
+  <link rel="stylesheet" type="text/css" href="../css/style.css" />
+  <link rel="stylesheet" type="text/css" href="../css/pages.css" />
+  <link rel="stylesheet" type="text/css" href="../css/project.css" />
+  <link rel="stylesheet" type="text/css" href="../css/player.css" />
+  <link rel="stylesheet" type="text/css" href="../css/loader.css" />
+  <script src="../js/hour.js"></script>
+  <script src="../js/loader.js"></script>
+</head>
+<body class="sub">
+<div class="loader" role="status">
+  <div class="loader-clock"></div>
+  <p>LOADING</p>
+</div>
+<main class="wrap">
+  <header class="top">
+    <h1 data-preview="title">Project name</h1>
+    <a class="back" href="../projects.xhtml">Back to projects</a>
+  </header>
+    <nav class="tabs" aria-label="Project pages">
+      <a href="template.xhtml" class="is-active" aria-current="page">Overview</a>
+      <a href="template/map.xhtml">Map</a>
+      <a href="template/wiki.xhtml">Wiki</a>
+      <a href="template/lore.xhtml">Lore library</a>
+    </nav>
+    <figure class="comic hero" tabindex="0"><img data-preview="photo" src="../images/photo1.svg" alt="Describe this picture" /></figure>
+    <p class="lead" data-preview="summary">One or two sentences about the project.</p>
+
+    <dl class="facts">
+      <div><dt>Status</dt><dd data-preview="status">Planning</dd></div>
+      <div><dt>Type</dt><dd>Type of project</dd></div>
+      <div><dt>Started</dt><dd>Add a date</dd></div>
+      <!-- Change value="30" (out of 100) to move the bar -->
+      <div><dt>Progress (sample)</dt><dd><progress max="100" value="30">30 of 100</progress></dd></div>
+    </dl>
+
+    <div class="boxes">
+      <section class="box wide">
+        <h2>What it is</h2>
+        <p>Describe the project: what it is about and who it is for.</p>
+      </section>
+      <section class="box">
+        <h2>Why I am making it</h2>
+        <p>Write what started it.</p>
+      </section>
+      <section class="box dark">
+        <h2>Next up</h2>
+        <ul><li>First task</li><li>Second task</li><li>Third task</li></ul>
+      </section>
+      <section class="box">
+        <h2>What I learned</h2>
+        <p>Problems you solved, or things you would do differently.</p>
+      </section>
+    </div>
+
+    <h2>Timeline</h2>
+    <!-- Copy one <li> to add an update. Newest first. -->
+    <ol class="timeline">
+      <li><strong>Add a date</strong><p>The latest update.</p></li>
+      <li><strong>Add a date</strong><p>An earlier milestone.</p></li>
+      <li><strong>Add a date</strong><p>How it began.</p></li>
+    </ol>
+
+    <h2>Pictures</h2>
+    <div class="grid">
+      <figure class="comic" tabindex="0"><img data-preview="photo" src="../images/photo2.svg" alt="Describe this picture" /></figure>
+      <figure class="comic" tabindex="0"><img data-preview="photo" src="../images/photo3.svg" alt="Describe this picture" /></figure>
+    </div>
+</main>
+<script src="../js/previews.js"></script>
+<script src="../js/player.js"></script>
+</body>
+</html>

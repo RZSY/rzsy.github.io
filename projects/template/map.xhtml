@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project name map</title>
+  <link rel="icon" type="image/png" href="../../images/favicon.png" />
+  <link rel="stylesheet" type="text/css" href="../../css/fonts.css" />
+  <link rel="stylesheet" type="text/css" href="../../css/colours.css" />
+  <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+  <link rel="stylesheet" type="text/css" href="../../css/pages.css" />
+  <link rel="stylesheet" type="text/css" href="../../css/project.css" />
+  <link rel="stylesheet" type="text/css" href="../../css/loader.css" />
+  <script src="../../js/hour.js"></script>
+  <script src="../../js/loader.js"></script>
+</head>
+<body class="sub">
+<div class="loader" role="status">
+  <div class="loader-clock"></div>
+  <p>LOADING</p>
+</div>
+<main class="wrap">
+  <header class="top">
+    <h1>Project name</h1>
+    <a class="back" href="../../projects.xhtml">All projects</a>
+  </header>
+    <nav class="tabs" aria-label="Project pages">
+      <a href="../template.xhtml">Overview</a>
+      <a href="map.xhtml" class="is-active" aria-current="page">Map</a>
+      <a href="wiki.xhtml">Wiki</a>
+      <a href="lore.xhtml">Lore library</a>
+    </nav>
+    <p class="lead">Select a point to read about it. Drag or scroll to move around.</p>
+    <div class="map" data-map="yes">
+      <div class="map-tools" hidden="hidden">
+        <button type="button" data-zoom="out">Zoom out</button>
+        <button type="button" data-zoom="in">Zoom in</button>
+        <span class="legend"></span>
+      </div>
+      <div class="map-view" hidden="hidden"></div>
+      <div class="map-detail" aria-live="polite" hidden="hidden"></div>
+    <ul class="map-lines">
+      <li data-line="main" data-colour="#ff3d7f">Main story</li>
+      <li data-line="council" data-colour="#ffd23f">The council</li>
+      <li data-line="road" data-colour="#3fd0ff">The road</li>
+    </ul>
+    <!-- One <li> per point. data-after lists the id(s) it follows:
+         two points with the same data-after = a fork; two ids in one data-after = a merge. -->
+    <ol class="map-points">
+      <li id="start" data-line="main">
+        <h3>The opening</h3>
+        <p>Where the story begins. <a href="wiki.xhtml">Read more</a></p>
+      </li>
+      <li id="call" data-line="main" data-after="start">
+        <h3>A turning point</h3>
+        <p>Describe what changes. <a href="wiki.xhtml">Read more</a></p>
+      </li>
+      <li id="seats" data-line="council" data-after="call">
+        <h3>Council thread</h3>
+        <p>This line forks from the main story. <a href="wiki.xhtml">Read more</a></p>
+      </li>
+      <li id="walk" data-line="road" data-after="call">
+        <h3>Road thread</h3>
+        <p>A second fork, running alongside. <a href="wiki.xhtml">Read more</a></p>
+      </li>
+      <li id="vote" data-line="council" data-after="seats">
+        <h3>Chapter nine</h3>
+        <p>The council has assembled. <a href="wiki.xhtml">Read more</a></p>
+      </li>
+      <li id="storm" data-line="road" data-after="walk">
+        <h3>Trouble on the road</h3>
+        <p>Describe the event. <a href="wiki.xhtml">Read more</a></p>
+      </li>
+      <li id="meet" data-line="main" data-after="vote storm">
+        <h3>The threads meet</h3>
+        <p>Two lines merge back together. <a href="wiki.xhtml">Read more</a></p>
+      </li>
+      <li id="end" data-line="main" data-after="meet">
+        <h3>What comes next</h3>
+        <p>Add your next point. <a href="wiki.xhtml">Read more</a></p>
+      </li>
+    </ol>
+    </div>
+</main>
+<script src="../../js/map.js"></script>
+</body>
+</html>

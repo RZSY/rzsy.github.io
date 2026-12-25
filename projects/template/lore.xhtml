@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project name lore library</title>
+  <link rel="icon" type="image/png" href="../../images/favicon.png" />
+  <link rel="stylesheet" type="text/css" href="../../css/fonts.css" />
+  <link rel="stylesheet" type="text/css" href="../../css/colours.css" />
+  <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+  <link rel="stylesheet" type="text/css" href="../../css/pages.css" />
+  <link rel="stylesheet" type="text/css" href="../../css/project.css" />
+  <link rel="stylesheet" type="text/css" href="../../css/loader.css" />
+  <script src="../../js/hour.js"></script>
+  <script src="../../js/loader.js"></script>
+</head>
+<body class="sub">
+<div class="loader" role="status">
+  <div class="loader-clock"></div>
+  <p>LOADING</p>
+</div>
+<main class="wrap">
+  <header class="top">
+    <h1>Project name</h1>
+    <a class="back" href="../../projects.xhtml">All projects</a>
+  </header>
+    <nav class="tabs" aria-label="Project pages">
+      <a href="../template.xhtml">Overview</a>
+      <a href="map.xhtml">Map</a>
+      <a href="wiki.xhtml">Wiki</a>
+      <a href="lore.xhtml" class="is-active" aria-current="page">Lore library</a>
+    </nav>
+    <div class="library-tools">
+      <label>Search <input id="lore-search" type="search" /></label>
+      <!-- Shelf buttons: data-kind must match the "Kind" written on the entry pages -->
+      <button type="button" class="is-active" data-kind="">Everything</button>
+      <button type="button" data-kind="Characters">Characters</button>
+      <button type="button" data-kind="Places">Places</button>
+      <button type="button" data-kind="Factions">Factions</button>
+      <button type="button" data-kind="History">History</button>
+    </div>
+    <p id="lore-empty" hidden="hidden">Nothing on this shelf yet.</p>
+    <!-- To add an entry, copy one <a> block and change its href. The rest comes from that page. -->
+    <div class="library">
+      <a class="book" href="wiki/the-council.xhtml" data-from-page="yes">
+        <span class="comic"><img data-slot="cover" src="../../images/placeholder.svg" alt="" /></span>
+        <span class="book-text"><em data-slot="kind_of"></em><strong data-slot="title">Open entry</strong><span data-slot="summary"></span></span>
+      </a>
+      <a class="book" href="wiki/sample-character.xhtml" data-from-page="yes">
+        <span class="comic"><img data-slot="cover" src="../../images/placeholder.svg" alt="" /></span>
+        <span class="book-text"><em data-slot="kind_of"></em><strong data-slot="title">Open entry</strong><span data-slot="summary"></span></span>
+      </a>
+      <a class="book" href="wiki/sample-place.xhtml" data-from-page="yes">
+        <span class="comic"><img data-slot="cover" src="../../images/placeholder.svg" alt="" /></span>
+        <span class="book-text"><em data-slot="kind_of"></em><strong data-slot="title">Open entry</strong><span data-slot="summary"></span></span>
+      </a>
+      <a class="book" href="wiki/sample-event.xhtml" data-from-page="yes">
+        <span class="comic"><img data-slot="cover" src="../../images/placeholder.svg" alt="" /></span>
+        <span class="book-text"><em data-slot="kind_of"></em><strong data-slot="title">Open entry</strong><span data-slot="summary"></span></span>
+      </a>
+    </div>
+</main>
+<script src="../../js/previews.js"></script>
+<script src="../../js/library.js"></script>
+</body>
+</html>
