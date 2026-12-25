@@ -1,0 +1,39 @@
+@charset "utf-8";
+:root { --font: "Saira Embedded", "Arial Narrow", sans-serif; }
+/* Video player, styled like the rest of the site */
+.player { max-width: 960px; margin: 30px 16px 56px 0; background: #0b0b0b; color: #fff; border: 5px solid #0b0b0b; outline: 5px solid #fff; box-shadow: 16px 16px 0 5px var(--accent); font-family: var(--font); font-style: italic; }
+.marquee { display: flex; align-items: center; gap: 14px; padding: 8px 14px; background: var(--hill); border-bottom: 5px solid #0b0b0b; font-size: 28px; font-weight: 900; }
+.badge { flex: none; background: var(--accent); padding: 0 14px; transform: rotate(-5deg) scale(1.1); box-shadow: 4px 4px 0 #0b0b0b; font-size: 20px; }
+.screen { position: relative; background: #000; }
+.screen video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+.player:not(.started) video { filter: grayscale(1) contrast(1.3); }
+.player:not(.started) .screen::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; pointer-events: none; background: radial-gradient(circle, rgba(0,0,0,.6) 32%, transparent 36%) 0 0 / 6px 6px; }
+.player:not(.started) .screen:hover video { filter: none; }
+.player:not(.started) .screen:hover::after { opacity: 0; }
+.big-play { position: absolute; z-index: 2; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-7deg); font: italic 900 clamp(30px, 6vw, 60px) var(--font); color: #fff; background: transparent; border: 0; text-shadow: 6px 5px 0 var(--accent), -2px -2px 0 #000, 2px 2px 0 #000; cursor: pointer; }
+.big-play:hover { transform: translate(-50%, -50%) rotate(-7deg) scale(1.15); }
+.started .big-play { display: none; }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 12px; font-size: 19px; border-top: 5px solid #fff; }
+.bar button, .bar select { min-height: 42px; font: italic 900 20px var(--font); color: #0b1020; background: var(--paper); border: 0; padding: 4px 18px; cursor: pointer; clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%); }
+.bar select { clip-path: none; }
+.bar button.main { background: var(--accent); color: #fff; min-width: 100px; }
+.bar button:hover { filter: brightness(1.2); }
+.seek { flex: 1 1 100%; order: -1; height: 30px; margin: 0; background: transparent; -webkit-appearance: none; appearance: none; }
+.seek::-webkit-slider-runnable-track { height: 12px; background: repeating-linear-gradient(115deg, var(--menu) 0 8px, var(--hill) 8px 16px); border: 2px solid #fff; }
+.seek::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 28px; margin-top: -10px; background: var(--accent); border: 3px solid #fff; transform: skewX(-15deg); }
+.seek::-moz-range-track { height: 8px; background: var(--menu); border: 2px solid #fff; }
+.seek::-moz-range-thumb { width: 12px; height: 22px; border-radius: 0; background: var(--accent); border: 3px solid #fff; }
+.volume { width: 90px; accent-color: var(--accent); }
+.clock { font-variant-numeric: tabular-nums; margin-right: auto; }
+.if-playing, .if-muted, .playing .if-paused, .muted .if-sound { display: none; }
+.playing .if-playing, .muted .if-muted { display: inline; }
+.player-error { margin: 0; padding: 10px; background: #7a1020; }
+.playlist { list-style: none; margin: 0; padding: 14px 10px; counter-reset: clip; }
+.playlist a { counter-increment: clip; display: flex; gap: 16px; padding: 2px 12px; color: var(--menu); text-decoration: none; font-size: 28px; font-weight: 900; text-transform: uppercase; }
+.playlist a::before { content: counter(clip, decimal-leading-zero); opacity: .7; }
+.playlist a:hover, .playlist a.is-active { color: #fff; text-shadow: 4px 3px 0 var(--accent); }
+.player:fullscreen { max-width: none; margin: 0; outline: 0; display: flex; flex-direction: column; justify-content: center; }
+.player:fullscreen .screen { flex: 1; min-height: 0; }
+.player:fullscreen video { height: 100%; aspect-ratio: auto; }
+.player:fullscreen .playlist, .player:fullscreen .marquee { display: none; }
+@media (max-width: 600px) { .volume { display: none; } .marquee, .playlist a { font-size: 22px; } .bar { gap: 8px; } .bar button { padding: 4px 12px; } }

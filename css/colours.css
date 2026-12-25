@@ -1,0 +1,316 @@
+@charset "utf-8";
+/* One colour set per hour. Change any value to restyle that hour.
+   bg = sky, ring = circles, orb = clock face, hill and wave = lower bands,
+   menu = links, date = time text, paper = text card, accent = shadow */
+
+/* 00:00  Midnight */
+:root[data-hour="0"] {
+  --bg: hsl(232 80% 10%);
+  --ring: hsl(232 80% 34%);
+  --orb: hsl(212 90% 86%);
+  --hill: hsl(232 80% 20%);
+  --wave: hsl(217 80% 48%);
+  --menu: hsl(217 100% 82%);
+  --date: hsl(217 100% 84%);
+  --paper: hsl(232 70% 95%);
+  --accent: hsl(340 78% 48%);
+}
+
+/* 01:00  Small Hours */
+:root[data-hour="1"] {
+  --bg: hsl(245 70% 11%);
+  --ring: hsl(245 70% 35%);
+  --orb: hsl(225 90% 86%);
+  --hill: hsl(245 70% 21%);
+  --wave: hsl(230 80% 48%);
+  --menu: hsl(230 100% 82%);
+  --date: hsl(230 100% 84%);
+  --paper: hsl(245 70% 95%);
+  --accent: hsl(320 78% 48%);
+}
+
+/* 02:00  Small Hours */
+:root[data-hour="2"] {
+  --bg: hsl(258 62% 12%);
+  --ring: hsl(258 62% 36%);
+  --orb: hsl(238 90% 86%);
+  --hill: hsl(258 62% 22%);
+  --wave: hsl(243 80% 48%);
+  --menu: hsl(243 100% 82%);
+  --date: hsl(243 100% 84%);
+  --paper: hsl(258 70% 95%);
+  --accent: hsl(300 78% 48%);
+}
+
+/* 03:00  Deep Night */
+:root[data-hour="3"] {
+  --bg: hsl(270 55% 11%);
+  --ring: hsl(270 55% 35%);
+  --orb: hsl(250 90% 86%);
+  --hill: hsl(270 55% 21%);
+  --wave: hsl(255 80% 48%);
+  --menu: hsl(255 100% 82%);
+  --date: hsl(255 100% 84%);
+  --paper: hsl(270 70% 95%);
+  --accent: hsl(45 78% 48%);
+}
+
+/* 04:00  Before Dawn */
+:root[data-hour="4"] {
+  --bg: hsl(285 50% 14%);
+  --ring: hsl(285 50% 38%);
+  --orb: hsl(265 90% 86%);
+  --hill: hsl(285 50% 24%);
+  --wave: hsl(270 80% 48%);
+  --menu: hsl(270 100% 82%);
+  --date: hsl(270 100% 84%);
+  --paper: hsl(285 70% 95%);
+  --accent: hsl(30 78% 48%);
+}
+
+/* 05:00  First Light */
+:root[data-hour="5"] {
+  --bg: hsl(310 45% 19%);
+  --ring: hsl(310 45% 43%);
+  --orb: hsl(290 90% 86%);
+  --hill: hsl(310 45% 29%);
+  --wave: hsl(295 80% 48%);
+  --menu: hsl(295 100% 82%);
+  --date: hsl(295 100% 84%);
+  --paper: hsl(310 70% 95%);
+  --accent: hsl(25 78% 48%);
+}
+
+/* 06:00  Sunrise */
+:root[data-hour="6"] {
+  --bg: hsl(345 55% 26%);
+  --ring: hsl(345 55% 50%);
+  --orb: hsl(325 90% 86%);
+  --hill: hsl(345 55% 36%);
+  --wave: hsl(330 80% 48%);
+  --menu: hsl(330 100% 82%);
+  --date: hsl(330 100% 84%);
+  --paper: hsl(345 70% 95%);
+  --accent: hsl(35 78% 48%);
+}
+
+/* 07:00  Early Morning */
+:root[data-hour="7"] {
+  --bg: hsl(14 65% 28%);
+  --ring: hsl(14 65% 52%);
+  --orb: hsl(354 90% 86%);
+  --hill: hsl(14 65% 38%);
+  --wave: hsl(359 80% 48%);
+  --menu: hsl(359 100% 82%);
+  --date: hsl(359 100% 84%);
+  --paper: hsl(14 70% 95%);
+  --accent: hsl(50 78% 48%);
+}
+
+/* 08:00  Morning */
+:root[data-hour="8"] {
+  --bg: hsl(28 75% 26%);
+  --ring: hsl(28 75% 50%);
+  --orb: hsl(8 90% 86%);
+  --hill: hsl(28 75% 36%);
+  --wave: hsl(13 80% 48%);
+  --menu: hsl(13 100% 82%);
+  --date: hsl(13 100% 84%);
+  --paper: hsl(28 70% 95%);
+  --accent: hsl(195 78% 48%);
+}
+
+/* 09:00  Morning */
+:root[data-hour="9"] {
+  --bg: hsl(42 80% 22%);
+  --ring: hsl(42 80% 46%);
+  --orb: hsl(22 90% 86%);
+  --hill: hsl(42 80% 32%);
+  --wave: hsl(27 80% 48%);
+  --menu: hsl(27 100% 82%);
+  --date: hsl(27 100% 84%);
+  --paper: hsl(42 70% 95%);
+  --accent: hsl(200 78% 48%);
+}
+
+/* 10:00  Late Morning */
+:root[data-hour="10"] {
+  --bg: hsl(165 60% 19%);
+  --ring: hsl(165 60% 43%);
+  --orb: hsl(145 90% 86%);
+  --hill: hsl(165 60% 29%);
+  --wave: hsl(150 80% 48%);
+  --menu: hsl(150 100% 82%);
+  --date: hsl(150 100% 84%);
+  --paper: hsl(165 70% 95%);
+  --accent: hsl(15 78% 48%);
+}
+
+/* 11:00  Late Morning */
+:root[data-hour="11"] {
+  --bg: hsl(185 75% 20%);
+  --ring: hsl(185 75% 44%);
+  --orb: hsl(165 90% 86%);
+  --hill: hsl(185 75% 30%);
+  --wave: hsl(170 80% 48%);
+  --menu: hsl(170 100% 82%);
+  --date: hsl(170 100% 84%);
+  --paper: hsl(185 70% 95%);
+  --accent: hsl(20 78% 48%);
+}
+
+/* 12:00  Noon */
+:root[data-hour="12"] {
+  --bg: hsl(200 85% 26%);
+  --ring: hsl(200 85% 50%);
+  --orb: hsl(180 90% 86%);
+  --hill: hsl(200 85% 36%);
+  --wave: hsl(185 80% 48%);
+  --menu: hsl(185 100% 82%);
+  --date: hsl(185 100% 84%);
+  --paper: hsl(200 70% 95%);
+  --accent: hsl(45 78% 48%);
+}
+
+/* 13:00  Afternoon */
+:root[data-hour="13"] {
+  --bg: hsl(210 80% 27%);
+  --ring: hsl(210 80% 51%);
+  --orb: hsl(190 90% 86%);
+  --hill: hsl(210 80% 37%);
+  --wave: hsl(195 80% 48%);
+  --menu: hsl(195 100% 82%);
+  --date: hsl(195 100% 84%);
+  --paper: hsl(210 70% 95%);
+  --accent: hsl(35 78% 48%);
+}
+
+/* 14:00  Afternoon */
+:root[data-hour="14"] {
+  --bg: hsl(190 65% 22%);
+  --ring: hsl(190 65% 46%);
+  --orb: hsl(170 90% 86%);
+  --hill: hsl(190 65% 32%);
+  --wave: hsl(175 80% 48%);
+  --menu: hsl(175 100% 82%);
+  --date: hsl(175 100% 84%);
+  --paper: hsl(190 70% 95%);
+  --accent: hsl(10 78% 48%);
+}
+
+/* 15:00  Late Afternoon */
+:root[data-hour="15"] {
+  --bg: hsl(155 45% 19%);
+  --ring: hsl(155 45% 43%);
+  --orb: hsl(135 90% 86%);
+  --hill: hsl(155 45% 29%);
+  --wave: hsl(140 80% 48%);
+  --menu: hsl(140 100% 82%);
+  --date: hsl(140 100% 84%);
+  --paper: hsl(155 70% 95%);
+  --accent: hsl(40 78% 48%);
+}
+
+/* 16:00  Golden Hour */
+:root[data-hour="16"] {
+  --bg: hsl(36 75% 21%);
+  --ring: hsl(36 75% 45%);
+  --orb: hsl(16 90% 86%);
+  --hill: hsl(36 75% 31%);
+  --wave: hsl(21 80% 48%);
+  --menu: hsl(21 100% 82%);
+  --date: hsl(21 100% 84%);
+  --paper: hsl(36 70% 95%);
+  --accent: hsl(350 78% 48%);
+}
+
+/* 17:00  Sunset */
+:root[data-hour="17"] {
+  --bg: hsl(12 70% 24%);
+  --ring: hsl(12 70% 48%);
+  --orb: hsl(352 90% 86%);
+  --hill: hsl(12 70% 34%);
+  --wave: hsl(357 80% 48%);
+  --menu: hsl(357 100% 82%);
+  --date: hsl(357 100% 84%);
+  --paper: hsl(12 70% 95%);
+  --accent: hsl(45 78% 48%);
+}
+
+/* 18:00  Dusk */
+:root[data-hour="18"] {
+  --bg: hsl(340 60% 22%);
+  --ring: hsl(340 60% 46%);
+  --orb: hsl(320 90% 86%);
+  --hill: hsl(340 60% 32%);
+  --wave: hsl(325 80% 48%);
+  --menu: hsl(325 100% 82%);
+  --date: hsl(325 100% 84%);
+  --paper: hsl(340 70% 95%);
+  --accent: hsl(30 78% 48%);
+}
+
+/* 19:00  Evening */
+:root[data-hour="19"] {
+  --bg: hsl(300 45% 19%);
+  --ring: hsl(300 45% 43%);
+  --orb: hsl(280 90% 86%);
+  --hill: hsl(300 45% 29%);
+  --wave: hsl(285 80% 48%);
+  --menu: hsl(285 100% 82%);
+  --date: hsl(285 100% 84%);
+  --paper: hsl(300 70% 95%);
+  --accent: hsl(45 78% 48%);
+}
+
+/* 20:00  Evening */
+:root[data-hour="20"] {
+  --bg: hsl(265 50% 19%);
+  --ring: hsl(265 50% 43%);
+  --orb: hsl(245 90% 86%);
+  --hill: hsl(265 50% 29%);
+  --wave: hsl(250 80% 48%);
+  --menu: hsl(250 100% 82%);
+  --date: hsl(250 100% 84%);
+  --paper: hsl(265 70% 95%);
+  --accent: hsl(340 78% 48%);
+}
+
+/* 21:00  Night */
+:root[data-hour="21"] {
+  --bg: hsl(235 60% 18%);
+  --ring: hsl(235 60% 42%);
+  --orb: hsl(215 90% 86%);
+  --hill: hsl(235 60% 28%);
+  --wave: hsl(220 80% 48%);
+  --menu: hsl(220 100% 82%);
+  --date: hsl(220 100% 84%);
+  --paper: hsl(235 70% 95%);
+  --accent: hsl(330 78% 48%);
+}
+
+/* 22:00  Night */
+:root[data-hour="22"] {
+  --bg: hsl(222 75% 16%);
+  --ring: hsl(222 75% 40%);
+  --orb: hsl(202 90% 86%);
+  --hill: hsl(222 75% 26%);
+  --wave: hsl(207 80% 48%);
+  --menu: hsl(207 100% 82%);
+  --date: hsl(207 100% 84%);
+  --paper: hsl(222 70% 95%);
+  --accent: hsl(340 78% 48%);
+}
+
+/* 23:00  Late Night */
+:root[data-hour="23"] {
+  --bg: hsl(218 95% 15%);
+  --ring: hsl(218 95% 39%);
+  --orb: hsl(198 90% 86%);
+  --hill: hsl(218 95% 25%);
+  --wave: hsl(203 80% 48%);
+  --menu: hsl(203 100% 82%);
+  --date: hsl(203 100% 84%);
+  --paper: hsl(218 70% 95%);
+  --accent: hsl(340 78% 48%);
+}

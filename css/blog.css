@@ -1,0 +1,62 @@
+@charset "utf-8";
+/* Only for the blog. Edit reading colours and fonts here. */
+
+/* Background choices: light version first, dark version second */
+body.blog { --page: var(--paper); --ink: #16181d; --soft: #4d5361; --link: #0a4fb0; --read-font: Georgia, "Times New Roman", serif; --read-size: 20px; }
+body.blog[data-background="plain"] { --page: #ffffff; }
+body.blog[data-background="cream"] { --page: #f6ecd6; }
+body.blog[data-background="mint"]  { --page: #e4f4e8; }
+body.blog[data-background="sky"]   { --page: #e3f0fb; }
+body.blog[data-background="rose"]  { --page: #fbe8ee; }
+body.blog[data-mode="dark"] { --page: #17151f; --page: color-mix(in srgb, var(--bg) 45%, #08080c); --ink: #ece9f2; --soft: #b5b2c2; --link: #9ccbff; }
+body.blog[data-mode="dark"][data-background="plain"] { --page: #14161a; }
+body.blog[data-mode="dark"][data-background="cream"] { --page: #221d14; }
+body.blog[data-mode="dark"][data-background="mint"]  { --page: #12211a; }
+body.blog[data-mode="dark"][data-background="sky"]   { --page: #101c2b; }
+body.blog[data-mode="dark"][data-background="rose"]  { --page: #261419; }
+
+/* Font choices */
+body.blog[data-font="sans"]  { --read-font: system-ui, "Segoe UI", Arial, sans-serif; }
+body.blog[data-font="easy"]  { --read-font: Verdana, Tahoma, sans-serif; }
+body.blog[data-font="mono"]  { --read-font: "Courier New", monospace; }
+body.blog[data-font="theme"] { --read-font: "Saira Embedded", "Arial Narrow", sans-serif; }
+
+body.blog { margin: 0; min-height: 100vh; color: var(--ink); font-family: var(--read-font); font-size: var(--read-size); background: linear-gradient(172deg, transparent 72%, var(--hill) 72.2%, var(--hill) 86%, var(--wave) 86.2%) fixed, var(--bg); }
+.toolbar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 14px; padding: 10px; background: #0b0b0b; color: #fff; border-bottom: 5px solid var(--accent); font: italic 900 18px var(--font); }
+.toolbar button, .toolbar select { min-height: 36px; font: inherit; color: #0b1020; background: var(--paper); border: 0; padding: 2px 12px; cursor: pointer; }
+.toolbar a { color: #fff; font-size: 20px; }
+.to-light, body.blog[data-mode="dark"] .to-dark { display: none; }
+body.blog[data-mode="dark"] .to-light { display: inline; }
+
+/* Big titles sit on the coloured sky */
+.masthead { max-width: 1100px; margin: 0 auto; padding: 36px 20px 8px; color: #fff; }
+.masthead h1 { margin: 0; font: italic 900 clamp(52px, 12vw, 120px)/1 var(--font); transform: rotate(-4deg); text-shadow: 8px 6px 0 var(--accent); }
+
+/* The reading sheet */
+.article { max-width: 68ch; margin: 36px auto 70px; padding: 36px clamp(18px, 5vw, 56px); line-height: 1.75; overflow-wrap: break-word; background: var(--page); border: 5px solid #0b0b0b; box-shadow: 14px 14px 0 var(--accent); }
+@media (max-width: 800px) { .article { margin-left: 10px; margin-right: 20px; } }
+.article a { color: var(--link); }
+.article h1 { font: italic 900 2.6em/1.05 var(--font); margin: 0 0 12px; }
+.article h2 { font: italic 900 1.7em/1.2 var(--font); margin-top: 1.8em; border-bottom: 5px solid var(--accent); }
+.date { display: inline-block; margin: 0; padding: 0 12px; background: var(--accent); color: #fff; font: italic 900 .9em/1.6 var(--font); text-shadow: 1px 1px 0 #000; }
+.summary { color: var(--soft); }
+.article blockquote { margin: 1.5em 0; padding: 4px 20px; border: 4px solid var(--ink); border-left-width: 14px; font-style: italic; }
+.article .comic { margin: 2em 14px 2em 0; aspect-ratio: 16 / 9; }
+
+/* Blog list: cards with cover pictures. The newest is shown large. */
+.post-list { max-width: 1100px; margin: 0 auto; padding: 36px 24px 90px 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 40px; }
+.post { display: flex; flex-direction: column; background: var(--page); color: var(--ink); text-decoration: none; border: 5px solid #0b0b0b; box-shadow: 12px 12px 0 var(--accent); transition: transform .2s; }
+.post:hover { transform: translateY(-6px) rotate(-.6deg); }
+.post .comic { border: 0; outline: 0; box-shadow: none; border-bottom: 5px solid #0b0b0b; aspect-ratio: 16 / 9; }
+.post-text { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 18px 20px; }
+.post strong { font: italic 900 1.6em/1.1 var(--font); }
+.post:first-child { grid-column: 1 / -1; }
+@media (min-width: 800px) {
+  .post:first-child { flex-direction: row; }
+  .post:first-child .comic { flex: 3; border-bottom: 0; border-right: 5px solid #0b0b0b; min-height: 340px; }
+  .post:first-child .comic img { position: absolute; }
+  .post:first-child .post-text { flex: 2; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .post { transition: none; } }
+
+:root { --font: "Saira Embedded", "Arial Narrow", sans-serif; }

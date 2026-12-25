@@ -1,0 +1,13 @@
+@charset "utf-8";
+/* The paper notebook used by opinion pages. --line is the gap between ruled lines. */
+body.desk { margin: 0; min-height: 100vh; background: var(--bg); padding: 24px 12px 60px; font-family: var(--font); }
+.desk .back { display: block; max-width: 800px; margin: 0 auto 20px; color: var(--date); }
+.notebook { --line: 34px; position: relative; max-width: 800px; margin: 0 auto; min-height: 1020px; padding: calc(var(--line) * 2) 40px var(--line) 96px; color: #1d2a55; box-shadow: 0 18px 40px #0009, 6px 6px 0 #d8d2c2, 12px 12px 0 #bdb6a4;
+  font: 22px/var(--line) "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+  background: linear-gradient(90deg, transparent 74px, #e2737b 74px, #e2737b 76px, transparent 76px), repeating-linear-gradient(transparent 0, transparent 33px, #a9c6e8 33px, #a9c6e8 34px), #fdfbf3; }
+.notebook::before { content: ""; position: absolute; left: 20px; top: 0; bottom: 0; width: 26px; background: radial-gradient(circle at 50% 50%, var(--bg) 9px, transparent 10px) 0 0 / 26px calc(var(--line) * 2); }
+.notebook h1, .notebook h2, .notebook p, .notebook ul { margin: 0 0 var(--line); line-height: var(--line); }
+.notebook h1 { font-size: 30px; }
+.notebook h2 { font-size: 25px; }
+.notebook .comic { height: calc(var(--line) * 8); margin: 0 12px var(--line) 0; }
+@media (max-width: 600px) { .notebook { padding-left: 86px; padding-right: 18px; font-size: 19px; } }
